@@ -202,7 +202,12 @@ a { color: inherit; }
 }
 .hero-title em { font-style: italic; font-weight: 500; color: var(--gold-light); }
 .hero-lead { font-size: 17px; line-height: 1.75; color: rgba(255, 255, 255, .78); max-width: 600px; margin-bottom: 34px; }
-.hero-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
+.hero-actions { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+
+/* Celular: hero centrado */
+.hero-content { text-align: center; }
+.hero-content > * { margin-left: auto; margin-right: auto; }
+.eyebrow::before { display: none; }
 .hero-actions .btn { width: 100%; }
 
 /* Índice de servicios */
@@ -345,7 +350,7 @@ a { color: inherit; }
 .cta-final .btn { width: 100%; }
 
 /* ---------- 12. Footer ---------- */
-.site-footer { background: #060e1d; color: rgba(255, 255, 255, .6); padding: 44px 0 96px; font-size: 14px; }
+.site-footer { background: #060e1d; color: rgba(255, 255, 255, .6); padding: 44px 0; font-size: 14px; }
 .footer-inner { display: grid; gap: 24px; justify-items: center; text-align: center; }
 .footer-brand { display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .footer-brand strong { color: var(--white); font-weight: 600; }
@@ -363,17 +368,6 @@ a { color: inherit; }
 /* Enlaces aún sin completar (Instagram): ocultos hasta cargar la URL real */
 a[data-pending] { display: none !important; }
 
-/* ---------- 13. Botón flotante de WhatsApp ---------- */
-.wa-float {
-  position: fixed; right: 18px; bottom: 18px; z-index: 90;
-  width: 56px; height: 56px; display: grid; place-items: center;
-  border-radius: 50%; background: #25d366; color: var(--white);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, .25);
-  opacity: 0; visibility: hidden; transform: translateY(12px);
-  transition: opacity .25s, transform .25s, visibility .25s;
-}
-.wa-float .icon { width: 28px; height: 28px; }
-.wa-float.is-visible { opacity: 1; visibility: visible; transform: none; }
 
 /* ==========================================================================
    Tablet (≥ 720px)
@@ -382,6 +376,9 @@ a[data-pending] { display: none !important; }
   :root { --gutter: 36px; --section-y: 92px; }
 
   .hero { padding: 120px 0 112px; }
+  .hero-content { text-align: left; }
+  .hero-content > * { margin-left: 0; margin-right: 0; }
+  .eyebrow::before { display: block; }
   .hero-actions { flex-direction: row; align-items: center; gap: 28px; }
   .hero-actions .btn,
   .ads-footer .btn,
@@ -448,8 +445,6 @@ a[data-pending] { display: none !important; }
   .footer-inner { grid-template-columns: 1fr auto; justify-items: start; text-align: left; align-items: center; }
   .footer-brand { flex-direction: row; }
   .footer-copy { grid-column: 1 / -1; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, .06); width: 100%; }
-
-  .wa-float { right: 26px; bottom: 26px; }
 }
 
 /* Accesibilidad: menos movimiento si el usuario lo pidió */
@@ -468,7 +463,7 @@ a[data-pending] { display: none !important; }
     "description": "Marketing digital para abogados y estudios jurídicos: publicidad online y sitios web profesionales.",
     "url": "https://presenciajuridica.com.ar/",
     "image": "https://presenciajuridica.com.ar/img/og-presencia-juridica.jpg",
-    "telephone": "+5493385462953",
+    "telephone": "+5493516803784",
     "areaServed": { "@type": "Country", "name": "Argentina" }
   }
   </script>
@@ -500,7 +495,7 @@ a[data-pending] { display: none !important; }
           <li><a href="#otros-servicios">Otros servicios</a></li>
           <li><a href="#como-trabajamos">Cómo trabajamos</a></li>
         </ul>
-        <a class="btn btn-gold btn-sm nav-cta" href="https://wa.me/5493385462953?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Presencia%20Jur%C3%ADdica." target="_blank" rel="noopener">
+        <a class="btn btn-gold btn-sm nav-cta" href="https://wa.me/5493516803784?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Presencia%20Jur%C3%ADdica." target="_blank" rel="noopener">
           WhatsApp
         </a>
       </nav>
@@ -525,7 +520,7 @@ a[data-pending] { display: none !important; }
           Ayudamos a profesionales y estudios jurídicos a fortalecer su presencia digital y generar nuevas oportunidades de consulta mediante publicidad online y sitios web profesionales.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-gold" href="https://wa.me/5493385462953?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Presencia%20Jur%C3%ADdica." target="_blank" rel="noopener">
+          <a class="btn btn-gold" href="https://wa.me/5493516803784?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Presencia%20Jur%C3%ADdica." target="_blank" rel="noopener">
             <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
             Quiero más información
           </a>
@@ -602,7 +597,7 @@ a[data-pending] { display: none !important; }
           <p class="note">
             No trabajamos con promesas de resultados garantizados: cada estudio, área y zona es distinta. Lo que sí ofrecemos es planificación, criterio profesional y seguimiento constante.
           </p>
-          <a class="btn btn-navy" href="https://wa.me/5493385462953?text=Hola%2C%20quiero%20consultar%20por%20publicidad%20online%20para%20mi%20estudio%20jur%C3%ADdico." target="_blank" rel="noopener">
+          <a class="btn btn-navy" href="https://wa.me/5493516803784?text=Hola%2C%20quiero%20consultar%20por%20publicidad%20online%20para%20mi%20estudio%20jur%C3%ADdico." target="_blank" rel="noopener">
             <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
             Consultar por publicidad
           </a>
@@ -631,7 +626,7 @@ a[data-pending] { display: none !important; }
             <li>Información institucional organizada: el estudio y sus profesionales.</li>
           </ul>
 
-          <a class="btn btn-navy" href="https://wa.me/5493385462953?text=Hola%2C%20quiero%20consultar%20por%20un%20sitio%20web%20para%20mi%20estudio%20jur%C3%ADdico." target="_blank" rel="noopener">
+          <a class="btn btn-navy" href="https://wa.me/5493516803784?text=Hola%2C%20quiero%20consultar%20por%20un%20sitio%20web%20para%20mi%20estudio%20jur%C3%ADdico." target="_blank" rel="noopener">
             <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
             Consultar por un sitio web
           </a>
@@ -713,7 +708,7 @@ a[data-pending] { display: none !important; }
       <div class="container cta-inner">
         <h2 id="cta-title">Tu estudio jurídico puede dar el siguiente paso en el mundo digital.</h2>
         <p>Contanos sobre tu estudio y conversemos sobre cómo podemos ayudarte a fortalecer tu presencia online y generar nuevas oportunidades de consulta.</p>
-        <a class="btn btn-gold" href="https://wa.me/5493385462953?text=Hola%2C%20quiero%20contarles%20sobre%20mi%20estudio%20y%20conversar%20sobre%20c%C3%B3mo%20pueden%20ayudarme." target="_blank" rel="noopener">
+        <a class="btn btn-gold" href="https://wa.me/5493516803784?text=Hola%2C%20quiero%20contarles%20sobre%20mi%20estudio%20y%20conversar%20sobre%20c%C3%B3mo%20pueden%20ayudarme." target="_blank" rel="noopener">
           <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
           Contactar por WhatsApp
         </a>
@@ -732,12 +727,6 @@ a[data-pending] { display: none !important; }
 
       <ul class="footer-social">
         <li>
-          <a href="https://wa.me/5493385462953" target="_blank" rel="noopener" aria-label="WhatsApp de Presencia Jurídica">
-            <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
-            WhatsApp
-          </a>
-        </li>
-        <li>
           <!-- ⚠️ COMPLETAR: reemplazá el href por la URL del Instagram de Presencia Jurídica
                (ej.: https://www.instagram.com/tu_usuario/) y borrá el atributo data-pending="instagram".
                Mientras tenga data-pending, este enlace queda oculto. -->
@@ -751,11 +740,6 @@ a[data-pending] { display: none !important; }
       <p class="footer-copy">© <span id="year">2026</span> Presencia Jurídica · presenciajuridica.com.ar</p>
     </div>
   </footer>
-
-  <!-- Botón flotante de WhatsApp (aparece al pasar el hero) -->
-  <a class="wa-float" href="https://wa.me/5493385462953?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Presencia%20Jur%C3%ADdica." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
-    <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
-  </a>
 
   <!-- Íconos SVG reutilizables -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -779,8 +763,6 @@ a[data-pending] { display: none !important; }
   var header = document.querySelector('.site-header');
   var toggle = document.querySelector('.nav-toggle');
   var nav = document.getElementById('site-nav');
-  var waFloat = document.querySelector('.wa-float');
-  var hero = document.querySelector('.hero');
 
   /* --- Menú en celular --- */
   function closeMenu() {
@@ -810,13 +792,10 @@ a[data-pending] { display: none !important; }
     });
   }
 
-  /* --- Sombra del encabezado y botón flotante de WhatsApp --- */
+  /* --- Sombra del encabezado al hacer scroll --- */
   function onScroll() {
     var y = window.scrollY || window.pageYOffset;
     if (header) header.classList.toggle('is-scrolled', y > 8);
-    if (waFloat && hero) {
-      waFloat.classList.toggle('is-visible', y > hero.offsetHeight * 0.8);
-    }
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();

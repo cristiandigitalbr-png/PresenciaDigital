@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad | Presencia Jurídica</title>
+  <meta name="description" content="Política de privacidad de Presencia Jurídica: qué datos personales tratamos, con qué finalidad y cómo podés ejercer tus derechos según la Ley 25.326.">
+  <link rel="canonical" href="https://presenciajuridica.com.ar/privacidad.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0d1f3c">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMzEiIGZpbGw9IiMwZDFmM2MiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzlhODRjIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMiIgeT0iNDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCAnVGltZXMgTmV3IFJvbWFuJywgc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNjOWE4NGMiPlBKPC90ZXh0Pjwvc3ZnPgo=" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+/* ==========================================================================
+   Presencia Jurídica — Estilos
+   Mobile-first: los estilos base son para celular; los @media agregan
+   ajustes para tablet (≥ 720px) y escritorio (≥ 960px).
+   ========================================================================== */
+
+/* ---------- 1. Variables de marca ---------- */
+:root {
+  --navy:        #0d1f3c;
+  --navy-deep:   #081326;
+  --navy-soft:   #16294a;
+  --gold:        #c9a84c;
+  --gold-light:  #dfc278;
+  --gold-pale:   #f3ead3;
+  --paper:       #f8f6f1;
+  --white:       #ffffff;
+  --ink:         #111a2b;
+  --text:        #45505f;
+  --muted:       #6b7483;
+  --line:        #e4ded0;
+  --line-dark:   rgba(201, 168, 76, 0.18);
+
+  --font-serif:  "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans:   "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --container:   1160px;
+  --gutter:      22px;
+  --header-h:    64px;
+  --radius:      3px;
+  --section-y:   72px;
+}
+
+/* ---------- 2. Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--header-h); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, p, ul, ol, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+.container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip-link {
+  position: absolute; left: 12px; top: -60px; z-index: 200;
+  background: var(--gold); color: var(--navy-deep); padding: 10px 16px; font-weight: 600; text-decoration: none;
+}
+.skip-link:focus { top: 12px; }
+
+.icon { width: 18px; height: 18px; flex-shrink: 0; }
+
+/* ---------- 3. Botones y enlaces ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 52px; padding: 14px 28px;
+  font-family: var(--font-sans); font-size: 13px; font-weight: 600;
+  letter-spacing: 1.6px; text-transform: uppercase; text-decoration: none;
+  border-radius: var(--radius); border: 1px solid transparent;
+  transition: background-color .2s, color .2s, border-color .2s, transform .2s;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-gold { background: var(--gold); color: var(--navy-deep); }
+.btn-gold:hover { background: var(--gold-light); }
+.btn-navy { background: var(--navy); color: var(--white); }
+.btn-navy:hover { background: var(--navy-soft); }
+.btn-sm { min-height: 40px; padding: 8px 18px; font-size: 12px; }
+
+.link-arrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  color: var(--gold-light); font-size: 14px; font-weight: 500; text-decoration: none;
+  border-bottom: 1px solid rgba(223, 194, 120, .35); padding-bottom: 2px;
+}
+.link-arrow::after { content: "→"; transition: transform .2s; }
+.link-arrow:hover::after { transform: translateX(3px); }
+
+/* ---------- 4. Encabezado ---------- */
+.site-header {
+  position: sticky; top: 0; z-index: 100;
+  height: var(--header-h);
+  background: var(--navy-deep);
+  border-bottom: 1px solid var(--line-dark);
+  transition: box-shadow .25s;
+}
+.site-header.is-scrolled { box-shadow: 0 6px 24px rgba(8, 19, 38, .35); }
+.header-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.brand-seal {
+  width: 40px; height: 40px; flex-shrink: 0;
+  display: grid; place-items: center;
+  border: 1.5px solid var(--gold); border-radius: 50%;
+  font-family: var(--font-serif); font-weight: 700; font-size: 15px; color: var(--gold);
+}
+.brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+.brand-name { font-family: var(--font-serif); font-weight: 600; font-size: 17px; color: var(--white); }
+.brand-sub { font-size: 9px; letter-spacing: 2.6px; text-transform: uppercase; color: rgba(201, 168, 76, .75); }
+
+/* Botón de menú (celular) */
+.nav-toggle {
+  width: 44px; height: 44px; display: grid; place-items: center;
+  background: none; border: 1px solid var(--line-dark); border-radius: var(--radius); cursor: pointer;
+}
+.nav-toggle-bar, .nav-toggle-bar::before, .nav-toggle-bar::after {
+  display: block; width: 20px; height: 1.5px; background: var(--gold-light); position: relative; transition: transform .25s, background-color .25s;
+}
+.nav-toggle-bar::before, .nav-toggle-bar::after { content: ""; position: absolute; left: 0; }
+.nav-toggle-bar::before { top: -6px; }
+.nav-toggle-bar::after  { top: 6px; }
+.nav-toggle[aria-expanded="true"] .nav-toggle-bar { background: transparent; }
+.nav-toggle[aria-expanded="true"] .nav-toggle-bar::before { transform: translateY(6px) rotate(45deg); }
+.nav-toggle[aria-expanded="true"] .nav-toggle-bar::after  { transform: translateY(-6px) rotate(-45deg); }
+
+/* Menú desplegable (celular) */
+.site-nav {
+  position: absolute; top: var(--header-h); left: 0; right: 0;
+  background: var(--navy-deep); border-bottom: 1px solid var(--line-dark);
+  padding: 8px var(--gutter) 24px;
+  display: none;
+}
+.site-nav.is-open { display: block; }
+.site-nav ul { display: flex; flex-direction: column; }
+.site-nav li a {
+  display: block; padding: 14px 0;
+  color: rgba(255, 255, 255, .82); text-decoration: none; font-size: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, .06);
+}
+.site-nav li a:hover { color: var(--gold-light); }
+.nav-cta { margin-top: 18px; width: 100%; }
+
+/* ---------- 5. Hero ---------- */
+.hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  background: var(--navy-deep);
+  padding: 84px 0 76px;
+}
+.hero-media, .hero-media img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-media { z-index: -2; }
+.hero-media img { object-fit: cover; object-position: 60% center; filter: saturate(.75); }
+.hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(180deg, rgba(8, 19, 38, .82) 0%, rgba(8, 19, 38, .9) 100%);
+}
+.hero-content > * { max-width: 720px; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--gold);
+  margin-bottom: 22px;
+}
+.eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--gold); }
+.hero-title {
+  font-family: var(--font-serif); font-weight: 700;
+  font-size: clamp(34px, 8.4vw, 64px); line-height: 1.08; letter-spacing: -.5px;
+  color: var(--white); margin-bottom: 22px; text-wrap: balance;
+}
+.hero-title em { font-style: italic; font-weight: 500; color: var(--gold-light); }
+.hero-lead { font-size: 17px; line-height: 1.75; color: rgba(255, 255, 255, .78); max-width: 600px; margin-bottom: 34px; }
+.hero-actions { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+
+/* Celular: hero centrado */
+.hero-content { text-align: center; }
+.hero-content > * { margin-left: auto; margin-right: auto; }
+.eyebrow::before { display: none; }
+.hero-actions .btn { width: 100%; }
+
+/* Índice de servicios */
+.service-index { background: var(--navy); border-top: 1px solid var(--line-dark); }
+.service-index-grid { display: grid; grid-template-columns: 1fr; padding-top: 0; padding-bottom: 0; }
+.service-index-item {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 0; text-decoration: none; color: var(--white);
+  font-family: var(--font-serif); font-size: 18px; font-weight: 600;
+  border-bottom: 1px solid rgba(255, 255, 255, .07);
+}
+.service-index-item:last-child { border-bottom: 0; }
+.service-index-item small {
+  display: block; font-family: var(--font-sans); font-size: 10px; font-weight: 600;
+  letter-spacing: 2px; text-transform: uppercase; color: rgba(255, 255, 255, .45); margin-bottom: 2px;
+}
+.service-index-item.is-main small { color: var(--gold); }
+.service-index-num { font-family: var(--font-serif); font-size: 15px; color: var(--gold); opacity: .7; min-width: 24px; }
+.service-index-item:hover { color: var(--gold-light); }
+
+/* ---------- 6. Secciones genéricas ---------- */
+.section { padding: var(--section-y) 0; }
+.section-label {
+  font-size: 11px; font-weight: 600; letter-spacing: 2.6px; text-transform: uppercase;
+  color: #a88a35; margin-bottom: 14px;
+}
+.section-title {
+  font-family: var(--font-serif); font-weight: 700;
+  font-size: clamp(28px, 6.4vw, 46px); line-height: 1.12; letter-spacing: -.3px;
+  color: var(--ink); margin-bottom: 20px; text-wrap: balance;
+}
+.section-lead { font-size: 18px; line-height: 1.7; color: var(--ink); margin-bottom: 16px; }
+.split-text p + p { margin-top: 0; }
+.split-text > p:not(.section-label):not(.section-lead) { margin-bottom: 16px; }
+.section-head { max-width: 700px; margin-bottom: 40px; }
+
+/* Bloques texto + imagen */
+.split { display: grid; gap: 40px; align-items: center; }
+.split-media img {
+  width: 100%; aspect-ratio: 3 / 2; object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: 0 24px 50px -20px rgba(13, 31, 60, .35);
+}
+
+/* ---------- 7. Publicidad (servicio principal) ---------- */
+.section-ads { background: var(--paper); }
+.section-ads .section-title { font-size: clamp(30px, 7vw, 52px); }
+
+.feature-grid {
+  display: grid; gap: 1px; margin-top: 52px;
+  background: var(--line); border: 1px solid var(--line);
+}
+.feature { background: var(--white); padding: 28px 24px; }
+.feature-num {
+  display: block; font-family: var(--font-serif); font-size: 15px; font-weight: 600;
+  color: var(--gold); margin-bottom: 14px;
+  padding-bottom: 14px; border-bottom: 1px solid var(--gold-pale);
+}
+.feature h3 { font-family: var(--font-sans); font-size: 17px; font-weight: 600; color: var(--ink); line-height: 1.35; margin-bottom: 8px; }
+.feature p { font-size: 15px; line-height: 1.65; color: var(--text); }
+
+.ads-footer { display: flex; flex-direction: column; gap: 24px; margin-top: 36px; }
+.note {
+  font-size: 14px; line-height: 1.65; color: var(--muted);
+  padding-left: 16px; border-left: 2px solid var(--gold);
+  max-width: 620px;
+}
+.ads-footer .btn { width: 100%; }
+
+/* ---------- 8. Sitios web ---------- */
+.section-web { background: var(--white); }
+.check-list { margin: 26px 0 32px; display: grid; gap: 12px; }
+.check-list li {
+  position: relative; padding-left: 30px;
+  font-size: 15.5px; line-height: 1.55; color: var(--ink);
+}
+.check-list li::before {
+  content: ""; position: absolute; left: 0; top: 4px;
+  width: 18px; height: 18px; border-radius: 50%;
+  background: var(--gold-pale) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a88a35' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 11px no-repeat;
+}
+.section-web .btn { width: 100%; }
+
+/* ---------- 9. Otros servicios (fondo oscuro) ---------- */
+.section-dark { background: var(--navy); color: rgba(255, 255, 255, .72); }
+.section-dark .section-label { color: var(--gold); }
+.section-dark .section-title { color: var(--white); font-size: clamp(26px, 5.4vw, 38px); }
+.extra-grid { display: grid; gap: 16px; }
+.extra-card {
+  display: flex; gap: 18px; align-items: flex-start;
+  padding: 26px 22px;
+  border: 1px solid var(--line-dark); border-radius: var(--radius);
+  background: rgba(255, 255, 255, .025);
+}
+.extra-icon {
+  width: 26px; height: 26px; flex-shrink: 0; margin-top: 2px;
+  fill: none; stroke: var(--gold); stroke-width: 1.5; stroke-linecap: round;
+}
+.extra-card h3 { font-family: var(--font-sans); font-size: 17px; font-weight: 600; color: var(--white); margin-bottom: 6px; line-height: 1.35; }
+.extra-card p { font-size: 15px; line-height: 1.65; }
+
+/* ---------- 10. Cómo trabajamos ---------- */
+.section-process { background: var(--white); }
+.steps { display: grid; gap: 28px; counter-reset: step; }
+.step { position: relative; padding-left: 64px; }
+.step-num {
+  position: absolute; left: 0; top: 0;
+  width: 44px; height: 44px; display: grid; place-items: center;
+  border: 1px solid var(--gold); border-radius: 50%;
+  font-family: var(--font-serif); font-size: 18px; font-weight: 700; color: var(--navy);
+  background: var(--white);
+}
+.step h3 { font-family: var(--font-serif); font-size: 21px; font-weight: 600; color: var(--ink); line-height: 1.3; margin: 8px 0 6px; }
+.step p { font-size: 15.5px; }
+
+.commitments {
+  margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line);
+  display: grid; gap: 10px;
+}
+.commitments li {
+  display: flex; align-items: center; gap: 12px;
+  font-size: 14.5px; font-weight: 500; color: var(--ink);
+}
+.commitments li::before { content: ""; width: 6px; height: 6px; background: var(--gold); transform: rotate(45deg); flex-shrink: 0; }
+
+/* ---------- 11. CTA final ---------- */
+.cta-final {
+  background: var(--navy-deep);
+  border-top: 3px solid var(--gold);
+  padding: 76px 0;
+  text-align: center;
+}
+.cta-inner { max-width: 760px; }
+.cta-final h2 {
+  font-family: var(--font-serif); font-weight: 700;
+  font-size: clamp(27px, 6vw, 42px); line-height: 1.18; color: var(--white);
+  margin-bottom: 18px; text-wrap: balance;
+}
+.cta-final p { color: rgba(255, 255, 255, .72); font-size: 16.5px; margin: 0 auto 34px; max-width: 600px; }
+.cta-final .btn { width: 100%; }
+
+/* ---------- 12. Footer ---------- */
+.site-footer { background: #060e1d; color: rgba(255, 255, 255, .6); padding: 44px 0; font-size: 14px; }
+.footer-inner { display: grid; gap: 24px; justify-items: center; text-align: center; }
+.footer-brand { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.footer-brand strong { color: var(--white); font-weight: 600; }
+.footer-social { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+.footer-social a {
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 44px; padding: 8px 16px;
+  border: 1px solid var(--line-dark); border-radius: var(--radius);
+  color: var(--gold-light); text-decoration: none; font-size: 14px;
+  transition: border-color .2s, background-color .2s;
+}
+.footer-social a:hover { border-color: var(--gold); background: rgba(201, 168, 76, .06); }
+.footer-copy { font-size: 12.5px; color: rgba(255, 255, 255, .45); }
+
+/* Enlaces aún sin completar (Instagram): ocultos hasta cargar la URL real */
+a[data-pending] { display: none !important; }
+.footer-social:not(:has(a:not([data-pending]))) { display: none; }
+
+
+/* Enlaces legales del footer */
+.footer-legal { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; }
+.footer-legal a {
+  color: rgba(255, 255, 255, .6); text-decoration: none; font-size: 13.5px;
+  border-bottom: 1px solid transparent; transition: color .2s, border-color .2s;
+}
+.footer-legal a:hover, .footer-legal a[aria-current="page"] { color: var(--gold-light); border-bottom-color: rgba(223, 194, 120, .4); }
+
+/* ---------- 14. Páginas legales ---------- */
+.legal-back { color: var(--gold-light); font-size: 14px; text-decoration: none; white-space: nowrap; }
+.legal-back:hover { text-decoration: underline; }
+.legal-back-long { display: none; }
+@media (min-width: 720px) { .legal-back-long { display: inline; } .legal-back-short { display: none; } }
+.legal-main { background: var(--paper); padding: 56px 0 80px; }
+.legal-container { max-width: 800px; }
+.legal-title {
+  font-family: var(--font-serif); font-weight: 700; color: var(--ink);
+  font-size: clamp(32px, 7vw, 48px); line-height: 1.1; margin-bottom: 10px;
+}
+.legal-updated { font-size: 14px; color: var(--muted); padding-bottom: 28px; margin-bottom: 8px; border-bottom: 1px solid var(--line); }
+.legal-main section { padding: 26px 0; border-bottom: 1px solid var(--line); }
+.legal-main h2 { font-family: var(--font-serif); font-size: 22px; font-weight: 600; color: var(--ink); line-height: 1.3; margin-bottom: 12px; }
+.legal-main p, .legal-main li { font-size: 15.5px; line-height: 1.75; }
+.legal-main p + p, .legal-main ul + p, .legal-main p + ul { margin-top: 12px; }
+.legal-main ul { display: grid; gap: 6px; }
+.legal-main li { position: relative; padding-left: 20px; }
+.legal-main li::before { content: ""; position: absolute; left: 2px; top: .75em; width: 6px; height: 6px; background: var(--gold); transform: rotate(45deg); }
+.legal-main a { color: var(--navy); text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.legal-main strong { color: var(--ink); font-weight: 600; }
+.legal-box { margin-top: 16px; padding: 18px 20px; background: var(--white); border-left: 3px solid var(--gold); font-size: 14.5px !important; color: var(--text); }
+.legal-related { padding-top: 28px; font-size: 15px; }
+mark.pending { background: #fff0b3; color: #6b4e00; padding: 1px 5px; border-radius: 2px; font-weight: 500; }
+
+/* ==========================================================================
+   Tablet (≥ 720px)
+   ========================================================================== */
+@media (min-width: 720px) {
+  :root { --gutter: 36px; --section-y: 92px; }
+  .legal-main { padding: 80px 0 110px; }
+
+  .hero { padding: 120px 0 112px; }
+  .hero-content { text-align: left; }
+  .hero-content > * { margin-left: 0; margin-right: 0; }
+  .eyebrow::before { display: block; }
+  .hero-actions { flex-direction: row; align-items: center; gap: 28px; }
+  .hero-actions .btn,
+  .ads-footer .btn,
+  .section-web .btn,
+  .cta-final .btn { width: auto; }
+
+  .service-index-grid { grid-template-columns: repeat(3, 1fr); }
+  .service-index-item { padding: 22px 20px; border-bottom: 0; border-left: 1px solid rgba(255, 255, 255, .07); }
+  .service-index-item:first-child { border-left: 0; padding-left: 0; }
+
+  .feature-grid { grid-template-columns: repeat(2, 1fr); }
+  .feature { padding: 32px 30px; }
+
+  .extra-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .extra-card { padding: 32px 28px; }
+
+  .steps { grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  .step { padding-left: 0; padding-top: 0; }
+  .step-num { position: relative; margin-bottom: 18px; }
+  .steps .step:not(:last-child)::after {
+    content: ""; position: absolute; top: 22px; left: 60px; right: -16px;
+    height: 1px; background: var(--line);
+  }
+  .commitments { grid-template-columns: repeat(3, auto); justify-content: start; gap: 12px 40px; }
+}
+
+/* ==========================================================================
+   Escritorio (≥ 960px)
+   ========================================================================== */
+@media (min-width: 960px) {
+  :root { --header-h: 76px; --section-y: 112px; }
+
+  .nav-toggle { display: none; }
+  .site-nav {
+    position: static; display: flex; align-items: center; gap: 34px;
+    background: none; border: 0; padding: 0;
+  }
+  .site-nav ul { flex-direction: row; gap: 30px; }
+  .site-nav li a {
+    padding: 6px 0; border: 0;
+    font-size: 13px; font-weight: 500; letter-spacing: .4px;
+    color: rgba(255, 255, 255, .72);
+  }
+  .nav-cta { margin-top: 0; width: auto; }
+
+  .hero { padding: 150px 0 140px; }
+  .hero::before {
+    background: linear-gradient(90deg, rgba(8, 19, 38, .95) 0%, rgba(8, 19, 38, .86) 48%, rgba(8, 19, 38, .55) 100%);
+  }
+  .hero-lead { font-size: 18.5px; }
+
+  .split { grid-template-columns: 1fr 1fr; gap: 72px; }
+  .split-reverse .split-text { order: 2; }
+  .split-reverse .split-media { order: 1; }
+
+  .feature-grid { grid-template-columns: repeat(4, 1fr); margin-top: 64px; }
+
+  .ads-footer { flex-direction: row; align-items: center; justify-content: space-between; gap: 40px; }
+
+  .section-head { margin-bottom: 52px; }
+  .cta-final { padding: 104px 0; }
+
+  .site-footer { padding: 52px 0; }
+  .footer-inner { grid-template-columns: 1fr auto; justify-items: start; text-align: left; align-items: center; }
+  .footer-brand { flex-direction: row; }
+  .footer-legal { justify-content: flex-end; }
+  .footer-copy { grid-column: 1 / -1; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, .06); width: 100%; }
+}
+
+/* ==========================================================================
+   Animaciones
+   Sobrias y lentas: entrada del hero, aparición al hacer scroll y
+   respuestas sutiles al pasar el mouse. Se desactivan con "reducir movimiento".
+   ========================================================================== */
+:root { --ease: cubic-bezier(.22, .7, .18, 1); }
+
+/* Hero: zoom lento de la foto + entrada escalonada del texto */
+@keyframes heroZoom { from { transform: scale(1.14); } to { transform: scale(1); } }
+@keyframes riseIn   { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+@keyframes lineIn   { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+.hero-media img { animation: heroZoom 10s var(--ease) both; }
+.hero-content > * { animation: riseIn 1s var(--ease) both; }
+.hero-content > :nth-child(1) { animation-delay: .15s; }
+.hero-content > :nth-child(2) { animation-delay: .3s; }
+.hero-content > :nth-child(3) { animation-delay: .48s; }
+.hero-content > :nth-child(4) { animation-delay: .64s; }
+.eyebrow::before { transform-origin: left; animation: lineIn 1s .5s var(--ease) both; }
+.hero-title em { display: inline-block; animation: riseIn 1.1s .55s var(--ease) both; }
+
+.service-index-item { animation: riseIn .9s var(--ease) both; }
+.service-index-item:nth-child(1) { animation-delay: .8s; }
+.service-index-item:nth-child(2) { animation-delay: .92s; }
+.service-index-item:nth-child(3) { animation-delay: 1.04s; }
+.service-index-item span:last-child { position: relative; }
+.service-index-item span:last-child::after {
+  content: ""; position: absolute; left: 0; bottom: -4px; width: 100%; height: 1px;
+  background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform .4s var(--ease);
+}
+.service-index-item:hover span:last-child::after { transform: scaleX(1); }
+
+/* Aparición al hacer scroll (solo si hay JavaScript) */
+.js [data-reveal]:not([data-reveal="steps"]) {
+  opacity: 0; transform: translateY(34px);
+  transition: opacity .9s var(--ease), transform .9s var(--ease),
+              box-shadow .35s, background-color .35s, border-color .35s;
+  transition-delay: var(--d, 0s);
+}
+.js [data-reveal].is-in:not([data-reveal="steps"]) { opacity: 1; transform: none; }
+
+/* Imágenes: se descubren de abajo hacia arriba con un leve zoom */
+.split-media { overflow: hidden; border-radius: var(--radius); box-shadow: 0 24px 50px -20px rgba(13, 31, 60, .35); }
+.split-media img { box-shadow: none; transition: transform 1.4s var(--ease); }
+.js [data-reveal="image"] { transform: none !important; clip-path: inset(18% 0 0 0); transition: opacity 1s var(--ease), clip-path 1.2s var(--ease) !important; }
+.js [data-reveal="image"] img { transform: scale(1.12); }
+.js [data-reveal="image"].is-in { clip-path: inset(0 0 0 0); }
+.js [data-reveal="image"].is-in img { transform: scale(1); }
+.split-media:hover img { transform: scale(1.03) !important; }
+
+/* Títulos de sección: la etiqueta dorada se dibuja */
+.section-label { position: relative; }
+.js [data-reveal] .section-label::after {
+  content: ""; display: block; width: 36px; height: 1px; margin-top: 10px; background: currentColor;
+  transform: scaleX(0); transform-origin: left; transition: transform .9s .35s var(--ease);
+}
+.js [data-reveal].is-in .section-label::after { transform: scaleX(1); }
+
+/* Tarjetas de publicidad: línea dorada superior y elevación al pasar el mouse */
+.feature { position: relative; transition: background-color .35s, transform .35s var(--ease), box-shadow .35s; }
+.feature::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--gold);
+  transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ease);
+}
+.feature:hover { transform: translateY(-4px); box-shadow: 0 18px 36px -18px rgba(13, 31, 60, .3); z-index: 1; }
+.js .feature.is-in:hover { transform: translateY(-4px); }
+.feature:hover::before { transform: scaleX(1); }
+.feature-num { transition: letter-spacing .35s var(--ease); }
+.feature:hover .feature-num { letter-spacing: 2px; }
+
+/* Tarjetas de servicios complementarios */
+.extra-card { transition: border-color .35s, background-color .35s, transform .35s var(--ease); }
+.extra-card:hover { border-color: rgba(201, 168, 76, .5); background: rgba(255, 255, 255, .05); }
+.js .extra-card.is-in:hover { transform: translateY(-3px); }
+.extra-icon { transition: transform .45s var(--ease); }
+.extra-card:hover .extra-icon { transform: scale(1.12) rotate(-6deg); }
+
+/* Pasos: los números se llenan y la línea que los une se dibuja */
+.step-num { transition: background-color .4s, color .4s, transform .4s var(--ease); }
+.step:hover .step-num { background: var(--navy); color: var(--gold-light); transform: scale(1.06); }
+@media (min-width: 720px) {
+  .js .steps .step:not(:last-child)::after { transform: scaleX(0); transform-origin: left; transition: transform 1.1s var(--ease); }
+  .js .steps.is-in .step:nth-child(1)::after { transform: scaleX(1); transition-delay: .5s; }
+  .js .steps.is-in .step:nth-child(2)::after { transform: scaleX(1); transition-delay: .9s; }
+}
+
+/* Botones: brillo que recorre el botón al pasar el mouse */
+.btn { position: relative; overflow: hidden; isolation: isolate; }
+.btn::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; z-index: -1;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .35), transparent);
+  transform: skewX(-20deg); transition: left .7s var(--ease);
+}
+.btn:hover::after { left: 130%; }
+.btn:hover { box-shadow: 0 12px 28px -12px rgba(201, 168, 76, .6); }
+.btn-navy:hover { box-shadow: 0 12px 28px -12px rgba(13, 31, 60, .55); }
+
+/* CTA final: resplandor dorado suave que respira */
+.cta-final { position: relative; overflow: hidden; isolation: isolate; }
+.cta-final::before {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 760px; height: 760px; z-index: -1;
+  margin: -380px 0 0 -380px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(201, 168, 76, .12) 0%, transparent 62%);
+  animation: glow 7s ease-in-out infinite alternate;
+}
+@keyframes glow { from { transform: scale(.85); opacity: .6; } to { transform: scale(1.1); opacity: 1; } }
+
+/* Accesibilidad: menos movimiento si el usuario lo pidió */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  .js [data-reveal] { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+  .js [data-reveal="image"] img { transform: none !important; }
+  .js .steps .step::after, .js [data-reveal] .section-label::after { transform: none !important; }
+}
+
+</style>
+</head>
+<body class="legal">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Presencia Jurídica, volver al inicio">
+        <span class="brand-seal" aria-hidden="true">PJ</span>
+        <span class="brand-text">
+          <span class="brand-name">Presencia Jurídica</span>
+          <span class="brand-sub">Marketing para abogados</span>
+        </span>
+      </a>
+      <a href="index.html" class="legal-back">← <span class="legal-back-long">Volver al inicio</span><span class="legal-back-short">Inicio</span></a>
+    </div>
+  </header>
+
+  <main class="legal-main">
+    <div class="container legal-container">
+      <p class="section-label">Información legal</p>
+      <h1 class="legal-title">Política de privacidad</h1>
+      <p class="legal-updated">Última actualización: 7 de diciembre de 2026</p>
+
+      <!-- ⚠️ COMPLETAR: reemplazá cada texto marcado en amarillo ([COMPLETAR: ...]) con tus datos reales
+           y quitá la etiqueta <mark class="pending"> que lo rodea. -->
+
+      <section>
+        <h2>1. Quién es responsable de tus datos</h2>
+        <p>El responsable del tratamiento de los datos personales recolectados a través de este sitio (presenciajuridica.com.ar) y de los canales de contacto de Presencia Jurídica es:</p>
+        <ul>
+          <li><strong>Nombre o razón social:</strong> <mark class="pending">[COMPLETAR: nombre y apellido o razón social]</mark></li>
+          <li><strong>CUIT:</strong> <mark class="pending">[COMPLETAR: CUIT]</mark></li>
+          <li><strong>Domicilio:</strong> <mark class="pending">[COMPLETAR: domicilio legal]</mark></li>
+          <li><strong>Correo electrónico para consultas de privacidad:</strong> <mark class="pending">[COMPLETAR: email]</mark></li>
+          <li><strong>WhatsApp:</strong> <a href="https://wa.me/5493516803784" target="_blank" rel="noopener">+54 9 351 680-3784</a></li>
+        </ul>
+        <p>Esta política se rige por la Ley N.º 25.326 de Protección de los Datos Personales, su Decreto Reglamentario N.º 1558/2001 y las normas complementarias dictadas por la Agencia de Acceso a la Información Pública (AAIP).</p>
+      </section>
+
+      <section>
+        <h2>2. Qué datos recolectamos</h2>
+        <p>Este sitio no tiene formularios ni requiere registro. Solo tratamos los datos que vos decidís compartir con nosotros, principalmente cuando nos escribís por WhatsApp:</p>
+        <ul>
+          <li>Nombre y número de teléfono.</li>
+          <li>Datos de tu estudio o actividad profesional que nos cuentes (por ejemplo, nombre del estudio, áreas de práctica, localidad, redes sociales o sitio web).</li>
+          <li>El contenido de los mensajes que intercambiemos.</li>
+        </ul>
+        <p>Si contratás nuestros servicios, podemos tratar además los datos necesarios para prestarlos y facturarlos, y los accesos o materiales que nos proporciones para trabajar (por ejemplo, accesos a cuentas publicitarias o de redes sociales, textos e imágenes del estudio).</p>
+        <p>No te pedimos datos sensibles en los términos del artículo 2 de la Ley 25.326. Te pedimos que no nos envíes por WhatsApp información confidencial de tus propios clientes o de causas judiciales: no la necesitamos para prestar nuestros servicios.</p>
+      </section>
+
+      <section>
+        <h2>3. Para qué usamos tus datos</h2>
+        <ul>
+          <li>Responder tus consultas y enviarte información sobre nuestros servicios.</li>
+          <li>Preparar y enviarte propuestas de trabajo.</li>
+          <li>Prestar los servicios contratados y comunicarnos con vos durante el trabajo.</li>
+          <li>Cumplir con obligaciones legales, contables e impositivas.</li>
+        </ul>
+        <p>No vendemos, alquilamos ni cedemos tus datos personales a terceros para fines comerciales.</p>
+      </section>
+
+      <section>
+        <h2>4. Servicios de terceros</h2>
+        <p>Para funcionar, este sitio y nuestros canales de contacto utilizan servicios de terceros, que tratan algunos datos según sus propias políticas de privacidad:</p>
+        <ul>
+          <li><strong>WhatsApp (Meta Platforms):</strong> las conversaciones se realizan a través de esta aplicación.</li>
+          <li><strong>GitHub Pages (GitHub, Inc.):</strong> aloja este sitio web y puede registrar datos técnicos de las visitas, como la dirección IP, por motivos de seguridad.</li>
+          <li><strong>Google Fonts (Google LLC):</strong> provee las tipografías del sitio; al cargarlas, tu navegador se conecta a servidores de Google.</li>
+        </ul>
+        <p>Algunos de estos proveedores tienen servidores fuera de la Argentina, por lo que el uso de sus servicios puede implicar una transferencia internacional de datos.</p>
+      </section>
+
+      <section>
+        <h2>5. Cookies</h2>
+        <p>Este sitio no utiliza cookies propias ni herramientas de analítica o publicidad. Los servicios de terceros mencionados arriba pueden utilizar tecnologías propias según sus políticas.</p>
+        <!-- Si en el futuro agregás Google Analytics, el Píxel de Meta u otra herramienta de medición,
+             actualizá esta sección indicando cuál usás y para qué. -->
+      </section>
+
+      <section>
+        <h2>6. Cuánto tiempo guardamos tus datos</h2>
+        <p>Conservamos tus datos mientras sean necesarios para responder tu consulta o prestar los servicios contratados, y luego durante los plazos que exijan las normas legales, contables o impositivas aplicables. Cumplidos esos plazos, los eliminamos.</p>
+      </section>
+
+      <section>
+        <h2>7. Cómo protegemos tus datos</h2>
+        <p>Adoptamos medidas razonables para proteger la información que nos confiás y evitar su pérdida, alteración o acceso no autorizado, conforme al artículo 9 de la Ley 25.326. Los accesos que nos otorgues a cuentas o plataformas se usan únicamente para el trabajo acordado.</p>
+      </section>
+
+      <section>
+        <h2>8. Tus derechos</h2>
+        <p>Podés solicitar en cualquier momento el acceso, la rectificación, la actualización o la supresión de tus datos personales, escribiéndonos por WhatsApp o al correo indicado en el punto 1. Responderemos dentro de los plazos previstos por la Ley 25.326.</p>
+        <p class="legal-box">
+          El titular de los datos personales tiene la facultad de ejercer el derecho de acceso a los mismos en forma gratuita a intervalos no inferiores a seis meses, salvo que se acredite un interés legítimo al efecto, conforme lo establecido en el artículo 14, inciso 3, de la Ley N.º 25.326. La Agencia de Acceso a la Información Pública, en su carácter de Órgano de Control de la Ley N.º 25.326, tiene la atribución de atender las denuncias y reclamos que interpongan quienes resulten afectados en sus derechos por incumplimiento de las normas vigentes en materia de protección de datos personales.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Cambios en esta política</h2>
+        <p>Podemos actualizar esta política para reflejar cambios en nuestros servicios o en la normativa. La versión vigente es siempre la publicada en esta página, con su fecha de última actualización.</p>
+      </section>
+
+      <p class="legal-related">Ver también: <a href="terminos.html">Términos y condiciones</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-seal" aria-hidden="true">PJ</span>
+        <p><strong>Presencia Jurídica</strong> – Marketing Digital para Abogados.</p>
+      </div>
+      <ul class="footer-legal">
+        <li><a href="terminos.html">Términos y condiciones</a></li>
+        <li><a href="privacidad.html" aria-current="page">Política de privacidad</a></li>
+      </ul>
+      <p class="footer-copy">© <span id="year">2026</span> Presencia Jurídica · presenciajuridica.com.ar</p>
+    </div>
+  </footer>
+
+  <script>
+/* ==========================================================================
+   Presencia Jurídica — Interacciones mínimas
+   El sitio funciona completo sin JavaScript; esto solo suma comodidad.
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  var header = document.querySelector('.site-header');
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('site-nav');
+
+  /* --- Menú en celular --- */
+  function closeMenu() {
+    nav.classList.remove('is-open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.querySelector('.sr-only').textContent = 'Abrir menú';
+  }
+
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.querySelector('.sr-only').textContent = open ? 'Cerrar menú' : 'Abrir menú';
+    });
+
+    // Cerrar al elegir una opción
+    nav.addEventListener('click', function (e) {
+      if (e.target.closest('a')) closeMenu();
+    });
+
+    // Cerrar con Escape
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+        closeMenu();
+        toggle.focus();
+      }
+    });
+  }
+
+  /* --- Sombra del encabezado al hacer scroll --- */
+  function onScroll() {
+    var y = window.scrollY || window.pageYOffset;
+    if (header) header.classList.toggle('is-scrolled', y > 8);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* --- Aparición de secciones al hacer scroll --- */
+  var revealEls = document.querySelectorAll('[data-reveal]');
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function show(el) {
+    el.classList.add('is-in');
+    // Una vez visible, se quita la demora escalonada para que el hover responda al instante
+    var delay = parseFloat(getComputedStyle(el).getPropertyValue('--d')) || 0;
+    setTimeout(function () { el.style.setProperty('--d', '0s'); }, (delay + 1.3) * 1000);
+  }
+
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    revealEls.forEach(show);
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          show(entry.target);
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+    revealEls.forEach(function (el) { io.observe(el); });
+  }
+
+  /* --- Año actual en el footer --- */
+  var year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+})();
+
+</script>
+</body>
+</html>
